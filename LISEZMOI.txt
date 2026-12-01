@@ -1,0 +1,38 @@
+RUMITRACK — Suivez. Gérez. Prospérez.
+Application de démonstration pour la gestion d'élevages bovins, ovins et caprins au Bénin.
+
+DÉMARRAGE
+- Ouvrez index.html dans un navigateur moderne.
+- Cliquez sur « Voir la démo » pour ouvrir la connexion.
+- Aucun serveur, framework ou installation n'est nécessaire.
+
+PAGES
+- index.html : présentation, fonctionnalités, formules et accès à la démo.
+- login.html : connexion de démonstration par rôle.
+- dashboard.html : indicateurs, graphiques, derniers événements et alertes.
+- animaux.html et fiche-animal.html : recherche, filtres, fiches individuelles et historique.
+- troupeaux.html : groupes d'animaux, localisation et bergers affectés.
+- bergers.html : équipe, formulaire et historique des rapports journaliers.
+- finances.html : saisie des opérations, recettes, dépenses et bénéfice.
+- css/style.css : styles responsive mobile-first.
+- js/app.js : interface, données de démonstration et stockage local.
+
+DONNÉES ET HISTORIQUE
+- Les données sont enregistrées dans le localStorage de ce navigateur et restent propres à cet appareil.
+- La session de démonstration est également enregistrée localement. Déconnectez-vous depuis la sidebar pour la fermer.
+- Propriétaire : dagbeto@rumitrack.bj / 1234.
+- Berger : berger@rumitrack.bj / 1234 (compte associé au Troupeau Nord).
+- Admin : admin@rumitrack.bj / 1234.
+- Le Berger ne voit que les animaux, troupeaux, événements et rapports associés à son troupeau ; les Finances lui sont interdites.
+- Depuis le tableau de bord Propriétaire/Admin, exportez les données en JSON ou réinitialisez les données démo.
+- La fiche d'un animal permet d'ajouter un événement à l'historique et d'imprimer la fiche (option PDF dans la boîte d'impression du navigateur).
+- Le modèle du cheptel utilise une seule collection d'animaux avec le champ Espèce.
+- Les données initiales comprennent 12 animaux, 3 troupeaux, 3 bergers et plusieurs événements.
+- Les événements sont conservés dans l'historique et aucune action de suppression n'est proposée.
+- Le QR code, les photos et le compte sont simulés pour la démonstration.
+- Les données de démonstration peuvent être effacées depuis les paramètres de stockage du navigateur.
+
+NOTE
+Cette version est un prototype front-end autonome. Une mise en production avec comptes partagés,
+authentification, synchronisation entre appareils, sauvegardes et paiements nécessite un serveur.
+La connexion et les rôles sont simulés côté navigateur et ne constituent pas une authentification sécurisée.

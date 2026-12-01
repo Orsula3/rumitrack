@@ -1,0 +1,339 @@
+{
+  "exportedAt": "2026-11-30T20:00:31.150Z",
+  "animals": [
+    {
+      "id": "RT-001",
+      "identifier": "BO-4521",
+      "species": "Bovin",
+      "breed": "Borgou",
+      "sex": "Femelle",
+      "birth": "2021-04-15",
+      "status": "Vivant",
+      "herd": "troupeau-nord",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐄",
+      "weight": 312
+    },
+    {
+      "id": "RT-002",
+      "identifier": "BO-4522",
+      "species": "Bovin",
+      "breed": "Borgou",
+      "sex": "Mâle",
+      "birth": "2020-09-10",
+      "status": "Vivant",
+      "herd": "troupeau-nord",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐂",
+      "weight": 386
+    },
+    {
+      "id": "RT-003",
+      "identifier": "BO-4523",
+      "species": "Bovin",
+      "breed": "Lagunaire",
+      "sex": "Femelle",
+      "birth": "2022-01-21",
+      "status": "Vivant",
+      "herd": "troupeau-sud",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐄",
+      "weight": 248
+    },
+    {
+      "id": "RT-004",
+      "identifier": "BO-4524",
+      "species": "Bovin",
+      "breed": "Borgou",
+      "sex": "Femelle",
+      "birth": "2023-02-02",
+      "status": "Vivant",
+      "herd": "troupeau-nord",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐄",
+      "weight": 194
+    },
+    {
+      "id": "RT-005",
+      "identifier": "BO-4525",
+      "species": "Bovin",
+      "breed": "Azawak",
+      "sex": "Mâle",
+      "birth": "2021-07-12",
+      "status": "Vivant",
+      "herd": "troupeau-est",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐂",
+      "weight": 341
+    },
+    {
+      "id": "RT-006",
+      "identifier": "OV-1181",
+      "species": "Ovin",
+      "breed": "Djallonké",
+      "sex": "Femelle",
+      "birth": "2022-10-25",
+      "status": "Vivant",
+      "herd": "troupeau-sud",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐑",
+      "weight": 38
+    },
+    {
+      "id": "RT-007",
+      "identifier": "OV-1182",
+      "species": "Ovin",
+      "breed": "Djallonké",
+      "sex": "Mâle",
+      "birth": "2021-11-18",
+      "status": "Vivant",
+      "herd": "troupeau-sud",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐑",
+      "weight": 45
+    },
+    {
+      "id": "RT-008",
+      "identifier": "OV-1183",
+      "species": "Ovin",
+      "breed": "Mouton du Sahel",
+      "sex": "Femelle",
+      "birth": "2023-03-08",
+      "status": "Vivant",
+      "herd": "troupeau-est",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐑",
+      "weight": 31
+    },
+    {
+      "id": "RT-009",
+      "identifier": "OV-1184",
+      "species": "Ovin",
+      "breed": "Djallonké",
+      "sex": "Femelle",
+      "birth": "2022-06-14",
+      "status": "Vivant",
+      "herd": "troupeau-est",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐑",
+      "weight": 36
+    },
+    {
+      "id": "RT-010",
+      "identifier": "CA-0761",
+      "species": "Caprin",
+      "breed": "Chèvre naine",
+      "sex": "Femelle",
+      "birth": "2022-08-03",
+      "status": "Vivant",
+      "herd": "troupeau-est",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐐",
+      "weight": 29
+    },
+    {
+      "id": "RT-011",
+      "identifier": "CA-0762",
+      "species": "Caprin",
+      "breed": "Chèvre rousse de Maradi",
+      "sex": "Femelle",
+      "birth": "2021-12-17",
+      "status": "Vivant",
+      "herd": "troupeau-sud",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐐",
+      "weight": 34
+    },
+    {
+      "id": "RT-012",
+      "identifier": "CA-0763",
+      "species": "Caprin",
+      "breed": "Chèvre naine",
+      "sex": "Mâle",
+      "birth": "2023-05-01",
+      "status": "Vivant",
+      "herd": "troupeau-nord",
+      "owner": "Exploitation DAGBETO",
+      "photo": "🐐",
+      "weight": 23
+    }
+  ],
+  "herds": [
+    {
+      "id": "troupeau-nord",
+      "name": "Troupeau Nord",
+      "location": "Kandi, Alibori",
+      "shepherdId": "berger-1"
+    },
+    {
+      "id": "troupeau-sud",
+      "name": "Troupeau Sud",
+      "location": "Parakou, Borgou",
+      "shepherdId": "berger-2"
+    },
+    {
+      "id": "troupeau-est",
+      "name": "Troupeau Est",
+      "location": "Nikki, Borgou",
+      "shepherdId": "berger-3"
+    }
+  ],
+  "shepherds": [
+    {
+      "id": "berger-1",
+      "name": "Moussa Saka",
+      "phone": "+229 96 24 18 70",
+      "herdId": "troupeau-nord"
+    },
+    {
+      "id": "berger-2",
+      "name": "Bio Tchibozo",
+      "phone": "+229 97 31 52 08",
+      "herdId": "troupeau-sud"
+    },
+    {
+      "id": "berger-3",
+      "name": "Issa Karimou",
+      "phone": "+229 66 40 27 15",
+      "herdId": "troupeau-est"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-1",
+      "animalId": "RT-001",
+      "type": "Naissance",
+      "date": "2021-04-15",
+      "time": "06:20",
+      "description": "Naissance au troupeau Nord. Veau en bonne santé.",
+      "responsible": "Moussa Saka",
+      "photo": "📷"
+    },
+    {
+      "id": "evt-2",
+      "animalId": "RT-001",
+      "type": "Vaccination",
+      "date": "2026-11-12",
+      "time": "09:15",
+      "description": "Vaccination contre la PPCB — prochaine dose à contrôler.",
+      "responsible": "Dr. A. Bio",
+      "photo": "📷",
+      "reminder": "2026-12-12"
+    },
+    {
+      "id": "evt-3",
+      "animalId": "RT-001",
+      "type": "Déparasitage",
+      "date": "2026-10-19",
+      "time": "08:40",
+      "description": "Déparasitage préventif, traitement oral.",
+      "responsible": "Moussa Saka",
+      "photo": ""
+    },
+    {
+      "id": "evt-4",
+      "animalId": "RT-001",
+      "type": "Pesée",
+      "date": "2026-09-21",
+      "time": "07:50",
+      "description": "Poids enregistré : 312 kg.",
+      "responsible": "Bio Tchibozo",
+      "photo": "📷",
+      "value": 312
+    },
+    {
+      "id": "evt-5",
+      "animalId": "RT-001",
+      "type": "Traitement",
+      "date": "2026-08-07",
+      "time": "10:00",
+      "description": "Traitement antiparasitaire prescrit après consultation.",
+      "responsible": "Dr. A. Bio",
+      "photo": ""
+    },
+    {
+      "id": "evt-6",
+      "animalId": "RT-006",
+      "type": "Vaccination",
+      "date": "2026-11-25",
+      "time": "08:30",
+      "description": "Rappel annuel de vaccination.",
+      "responsible": "Dr. A. Bio",
+      "photo": "📷",
+      "reminder": "2026-12-08"
+    },
+    {
+      "id": "evt-7",
+      "animalId": "RT-003",
+      "type": "Mise bas",
+      "date": "2026-11-28",
+      "time": "04:45",
+      "description": "Mise bas sans complication, mère et petit en forme.",
+      "responsible": "Moussa Saka",
+      "photo": "📷"
+    },
+    {
+      "id": "evt-8",
+      "animalId": "RT-011",
+      "type": "Maladie",
+      "date": "2026-11-29",
+      "time": "11:20",
+      "description": "Baisse d'appétit signalée, suivi vétérinaire à prévoir.",
+      "responsible": "Issa Karimou",
+      "photo": ""
+    },
+    {
+      "id": "evt-9",
+      "animalId": "RT-002",
+      "type": "Saillie",
+      "date": "2026-11-21",
+      "time": "07:35",
+      "description": "Saillie observée au pâturage.",
+      "responsible": "Bio Tchibozo",
+      "photo": ""
+    }
+  ],
+  "reports": [],
+  "transactions": [
+    {
+      "id": "fin-1",
+      "type": "Dépense",
+      "date": "2026-11-28",
+      "category": "Alimentation",
+      "amount": 85000,
+      "description": "Complément alimentaire et tourteaux"
+    },
+    {
+      "id": "fin-2",
+      "type": "Dépense",
+      "date": "2026-11-22",
+      "category": "Santé",
+      "amount": 45000,
+      "description": "Vaccins et produits vétérinaires"
+    },
+    {
+      "id": "fin-3",
+      "type": "Recette",
+      "date": "2026-11-25",
+      "category": "Vente d'animal",
+      "amount": 280000,
+      "description": "Vente d'un mouton adulte"
+    },
+    {
+      "id": "fin-4",
+      "type": "Recette",
+      "date": "2026-11-17",
+      "category": "Vente de lait",
+      "amount": 64000,
+      "description": "Collecte laitière"
+    },
+    {
+      "id": "fin-5",
+      "type": "Dépense",
+      "date": "2026-11-13",
+      "category": "Transport",
+      "amount": 25000,
+      "description": "Transport au marché de Kandi"
+    }
+  ]
+}
