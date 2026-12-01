@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1A4D2E">
-  <meta name="description" content="RUMITRACK, l'application simple et complète pour suivre et gérer votre élevage au Bénin.">
-  <title>RUMITRACK — Suivez. Gérez. Prospérez.</title>
+  <meta name="theme-color" content="#0F3D2E">
+  <meta name="description" content="RUMITRACK accompagne les professionnels dans le suivi et la gestion de leur élevage au Bénin.">
+  <title>RUMITRACK — Gestion d'élevage au Bénin</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,58 +13,112 @@
 </head>
 <body class="landing-page" data-page="landing">
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="RUMITRACK accueil"><span class="brand-mark">R</span><span>RUMI<span class="brand-light">TRACK</span></span></a>
-    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <a class="brand" href="index.html" aria-label="RUMITRACK accueil">
+      <span class="brand-mark">R</span>
+      <span class="brand-copy"><strong>RUMITRACK</strong><small>Gestion d'élevage - Bénin</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
     <nav class="landing-nav" aria-label="Navigation principale">
-      <a href="#fonctionnalites">Fonctionnalités</a><a href="#pour-qui">Pour qui ?</a><a href="#tarifs">Tarifs</a>
-      <a class="button button-outline button-small" href="dashboard.html">Voir la démo</a>
-      <a class="button button-primary button-small" href="dashboard.html">Commencer gratuitement</a>
+      <a href="index.html">Accueil</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="animaux.html">Animaux</a>
+      <a href="troupeaux.html">Troupeaux</a>
+      <a href="bergers.html">Bergers</a>
+      <a href="finances.html">Finances</a>
+      <button class="app-nav-logout" type="button" data-action="logout">Déconnexion</button>
     </nav>
   </header>
   <main>
     <section class="landing-hero">
       <div class="hero-copy">
-        <span class="eyebrow"><span class="eyebrow-dot"></span> Pensé pour les éleveurs du Bénin</span>
-        <h1>Suivez. Gérez.<br><span>Prospérez.</span></h1>
-        <p>Votre élevage, enfin sous contrôle. Suivez chaque animal, anticipez les soins et prenez de meilleures décisions, directement depuis votre téléphone.</p>
-        <div class="hero-actions"><a class="button button-primary" href="dashboard.html">Commencer gratuitement <span aria-hidden="true">→</span></a><a class="button button-outline" href="dashboard.html"><span class="play-icon">▶</span> Voir la démo</a></div>
-        <div class="hero-proof"><div class="avatar-stack"><span>🐄</span><span>🐑</span><span>🐐</span></div><p><strong>Un seul outil.</strong> Tous vos troupeaux.</p></div>
-      </div>
-      <div class="hero-visual" aria-label="Aperçu du tableau de bord RUMITRACK">
-        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="visual-card visual-main">
-          <div class="visual-card-head"><div><span class="mini-label">VOTRE CHEPTEL</span><strong>Exploitation DAGBETO</strong></div><span class="live-dot">En direct</span></div>
-          <div class="visual-total"><strong>248</strong><span>animaux suivis <span class="positive">↗ 12%</span></span></div>
-          <div class="visual-bars"><span style="height:48%"></span><span style="height:62%"></span><span style="height:56%"></span><span style="height:77%"></span><span style="height:69%"></span><span style="height:88%"></span><span style="height:100%"></span></div>
-          <div class="visual-chart-labels"><span>Juin</span><span>Juil.</span><span>Août</span><span>Sept.</span><span>Oct.</span><span>Nov.</span><span>Déc.</span></div>
-          <div class="visual-species"><span><i class="species-dot cattle"></i>Bovins <b>124</b></span><span><i class="species-dot sheep"></i>Ovins <b>76</b></span><span><i class="species-dot goat"></i>Caprins <b>48</b></span></div>
+        <span class="eyebrow"><span class="eyebrow-dot"></span> SOLUTION DE GESTION POUR LES ÉLEVEURS</span>
+        <h1>Une gestion claire et structurée de votre élevage.</h1>
+        <p>RUMITRACK centralise le suivi des animaux, l’organisation des troupeaux et les informations financières de votre exploitation, dans une interface conçue pour le terrain.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="dashboard.html">Accéder à l'application</a>
+          <a class="button button-outline" href="dashboard.html">Se connecter</a>
         </div>
-        <div class="float-card float-alert"><span class="alert-icon">✳</span><span><strong>Vaccination à prévoir</strong><small>3 animaux · cette semaine</small></span><span class="arrow">→</span></div>
-        <div class="float-card float-birth"><span class="birth-icon">♡</span><span><strong>Nouvelle naissance</strong><small>Il y a 2 heures</small></span></div>
-        <div class="visual-caption">Une vision claire, à chaque étape.</div>
+        <div class="hero-proof"><p><strong>RUMITRACK</strong> — un outil de suivi au service de votre activité.</p></div>
       </div>
+      <aside class="hero-summary" aria-label="Domaines de gestion">
+        <span class="eyebrow">UNE VISION D'ENSEMBLE</span>
+        <h2>Les informations utiles, réunies au même endroit.</h2>
+        <p>Retrouvez les données essentielles de votre exploitation et suivez son activité au quotidien.</p>
+        <div class="summary-metrics"><span><strong>01</strong> Cheptel</span><span><strong>02</strong> Troupeaux</span><span><strong>03</strong> Gestion</span></div>
+      </aside>
     </section>
-    <section class="trust-strip"><span>CONÇU POUR LE TERRAIN</span><span>🌿 Simple à utiliser</span><span>📱 Adapté au mobile</span><span>🇧🇯 Pensé pour le Bénin</span></section>
+
     <section class="section feature-section" id="fonctionnalites">
-      <div class="section-heading"><span class="eyebrow">TOUT AU MÊME ENDROIT</span><h2>Le bon outil pour faire<br>grandir votre élevage.</h2><p>Fini les informations éparpillées. Tout ce qui compte pour vos animaux et votre activité, réuni dans une seule application.</p></div>
-      <div class="feature-grid">
-        <article class="feature-card"><span class="feature-icon icon-green">♧</span><h3>Gestion des troupeaux</h3><p>Retrouvez chaque animal, sa race, son âge et son troupeau en quelques secondes.</p></article>
-        <article class="feature-card"><span class="feature-icon icon-red">✚</span><h3>Santé animale</h3><p>Planifiez vaccinations et soins. Gardez un historique complet pour chaque bête.</p></article>
-        <article class="feature-card"><span class="feature-icon icon-purple">♡</span><h3>Reproduction</h3><p>Suivez les saillies, les gestations et les mises bas pour mieux anticiper.</p></article>
-        <article class="feature-card"><span class="feature-icon icon-yellow">₣</span><h3>Finances</h3><p>Suivez simplement vos dépenses, vos recettes et votre bénéfice d’exploitation.</p></article>
-        <article class="feature-card"><span class="feature-icon icon-blue">⌖</span><h3>Localisation GPS</h3><p>Repérez vos troupeaux et consignez les déplacements sur le terrain.</p></article>
-        <article class="feature-card"><span class="feature-icon icon-orange">▤</span><h3>Rapports clairs</h3><p>Visualisez l’évolution de votre cheptel et partagez les rapports de vos bergers.</p></article>
+      <div class="section-heading">
+        <span class="eyebrow">GESTION DE L'EXPLOITATION</span>
+        <h2>Un suivi organisé, au quotidien.</h2>
+        <p>Accédez rapidement aux principaux espaces de gestion de votre élevage.</p>
+      </div>
+      <div class="feature-grid home-feature-grid">
+        <article class="feature-card home-feature-card">
+          <span class="feature-icon icon-green">01</span>
+          <h3>Animaux</h3>
+          <p>Consultez les fiches individuelles, les caractéristiques et l'historique des événements de chaque animal.</p>
+          <a class="text-link" href="animaux.html">Consulter les animaux →</a>
+        </article>
+        <article class="feature-card home-feature-card">
+          <span class="feature-icon icon-gold">02</span>
+          <h3>Troupeaux</h3>
+          <p>Organisez les animaux par groupe et consultez les localisations et affectations de bergers.</p>
+          <a class="text-link" href="troupeaux.html">Consulter les troupeaux →</a>
+        </article>
+        <article class="feature-card home-feature-card">
+          <span class="feature-icon icon-slate">03</span>
+          <h3>Finances</h3>
+          <p>Enregistrez les opérations et suivez les recettes, les dépenses et le résultat de l'exploitation.</p>
+          <a class="text-link" href="finances.html">Consulter les finances →</a>
+        </article>
       </div>
     </section>
-    <section class="audience-section" id="pour-qui"><div class="audience-inner"><div class="audience-copy"><span class="eyebrow">POUR TOUTE L'ÉQUIPE</span><h2>Un élevage mieux suivi,<br>ensemble.</h2><p>Le propriétaire garde une vue d’ensemble. Le berger sait quoi surveiller. Le vétérinaire accède aux informations utiles.</p><a href="dashboard.html" class="text-link">Découvrir la démo <span>→</span></a></div><div class="audience-cards"><article><span class="audience-emoji">👨🏿‍🌾</span><div><h3>Propriétaires</h3><p>Pilotez votre activité et prenez des décisions éclairées.</p></div></article><article><span class="audience-emoji">🧑🏿‍🌾</span><div><h3>Bergers</h3><p>Enregistrez les observations et les événements du quotidien.</p></div></article><article><span class="audience-emoji">🩺</span><div><h3>Vétérinaires</h3><p>Consultez les soins passés et accompagnez chaque animal.</p></div></article></div></div></section>
-    <section class="section pricing-section" id="tarifs"><div class="section-heading"><span class="eyebrow">DES FORMULES SIMPLES</span><h2>Grandissez à votre rythme.</h2><p>Commencez simplement, puis choisissez l’accompagnement adapté à vos besoins.</p></div><div class="pricing-grid">
-      <article class="price-card"><span class="price-name">Essai gratuit</span><h3>0 <small>FCFA</small></h3><p>Pour découvrir RUMITRACK en toute liberté.</p><ul><li>Jusqu’à 30 animaux</li><li>Suivi santé et événements</li><li>Tableau de bord essentiel</li></ul><a href="dashboard.html" class="button button-outline button-full">Commencer gratuitement</a></article>
-      <article class="price-card price-featured"><span class="popular-label">LE PLUS CHOISI</span><span class="price-name">Standard</span><h3>5 000 <small>FCFA / mois</small></h3><p>Pour les élevages qui veulent passer à l’étape suivante.</p><ul><li>Animaux illimités</li><li>Finances et rapports avancés</li><li>Gestion des bergers</li></ul><a href="dashboard.html" class="button button-primary button-full">Choisir Standard</a></article>
-      <article class="price-card"><span class="price-name">Premium</span><h3>Sur mesure</h3><p>Un accompagnement adapté à votre exploitation.</p><ul><li>Toutes les fonctions Standard</li><li>Plusieurs exploitations</li><li>Accompagnement prioritaire</li></ul><a href="mailto:contact@rumitrack.bj" class="button button-outline button-full">Nous contacter</a></article>
-    </div><p class="pricing-note">La démo incluse est gratuite et fonctionne dans votre navigateur. Les offres payantes sont présentées à titre indicatif.</p></section>
-    <section class="cta-section"><div><span class="eyebrow">PRÊT À VOUS LANCER ?</span><h2>Votre élevage mérite<br>un suivi à sa hauteur.</h2><p>Découvrez RUMITRACK dès aujourd’hui, gratuitement.</p><a href="dashboard.html" class="button button-light">Ouvrir la démo <span>→</span></a></div><div class="cta-decoration">R</div></section>
+
+    <section class="audience-section" id="pour-qui">
+      <div class="audience-inner">
+        <div class="audience-copy">
+          <span class="eyebrow">CONÇU POUR LE SUIVI DE TERRAIN</span>
+          <h2>Une information lisible pour chaque activité.</h2>
+          <p>RUMITRACK facilite le partage des observations entre les responsables de l'exploitation et les équipes de bergers.</p>
+        </div>
+        <div class="audience-cards">
+          <article><span class="audience-emoji">01</span><div><h3>Suivi animal</h3><p>Fiches, événements et historique conservés dans le navigateur.</p></div></article>
+          <article><span class="audience-emoji">02</span><div><h3>Organisation des troupeaux</h3><p>Groupes, localisation et affectation des équipes.</p></div></article>
+          <article><span class="audience-emoji">03</span><div><h3>Indicateurs d'activité</h3><p>Une lecture synthétique des données enregistrées.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section access-section" id="tarifs">
+      <div class="access-card">
+        <div>
+          <span class="eyebrow">ACCÈS À LA DÉMONSTRATION</span>
+          <h2>Commencez le suivi de votre exploitation.</h2>
+          <p>Connectez-vous avec un compte de démonstration pour découvrir les fonctionnalités de RUMITRACK.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="dashboard.html">Accéder à l'application</a>
+          <a class="button button-outline" href="login.html">Se connecter</a>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">R</span><span>RUMI<span class="brand-light">TRACK</span></span></a><p>Suivez. Gérez. Prospérez.</p><div class="footer-links"><a href="#fonctionnalites">Fonctionnalités</a><a href="#tarifs">Tarifs</a><a href="mailto:contact@rumitrack.bj">Contact</a><a href="dashboard.html">Voir la démo</a></div><small>© 2025 RUMITRACK · Conçu pour les éleveurs du Bénin.</small></footer>
+  <footer class="site-footer">
+    <a class="brand" href="index.html" aria-label="RUMITRACK accueil">
+      <span class="brand-mark">R</span>
+      <span class="brand-copy"><strong>RUMITRACK</strong><small>Gestion d'élevage - Bénin</small></span>
+    </a>
+    <p>© 2026 RUMITRACK - Gestion d'élevage - Tous droits réservés</p>
+    <nav class="footer-links" aria-label="Liens complémentaires">
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#pour-qui">Pour qui ?</a>
+      <a href="#tarifs">Accès</a>
+      <a href="mailto:contact@rumitrack.bj">Contact</a>
+      <a href="dashboard.html">Voir la démonstration</a>
+    </nav>
+  </footer>
   <script src="js/app.js" defer></script>
 </body>
 </html>

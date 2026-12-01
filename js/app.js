@@ -141,6 +141,23 @@
     ["dashboard.html#settings", "⚙", "Paramètres", "settings"]
   ];
 
+  function sharedHeader() {
+    const navigation = [
+      ["index.html", "Accueil"],
+      ["dashboard.html", "Dashboard"],
+      ["animaux.html", "Animaux"],
+      ["troupeaux.html", "Troupeaux"],
+      ["bergers.html", "Bergers"],
+      ["finances.html", "Finances"]
+    ];
+    const nav = navigation.map(([href, label]) => `<a href="${href}">${label}</a>`).join("");
+    return `<header class="site-header app-site-header"><a class="brand app-brand" href="index.html"><span class="brand-mark">R</span><span class="app-brand-copy"><strong>RUMITRACK</strong><small>Gestion d'élevage - Bénin</small></span></a><button class="app-menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button><nav class="app-nav" aria-label="Navigation principale">${nav}<button type="button" class="app-nav-logout" data-action="logout">Déconnexion</button></nav></header>`;
+  }
+
+  function sharedFooter() {
+    return `<footer class="site-footer app-site-footer">© 2026 RUMITRACK - Gestion d'élevage - Tous droits réservés</footer>`;
+  }
+
   function shell(content) {
     const availableLinks = isShepherd ? links.filter(([, , , key]) => ["dashboard", "animals", "herds", "reports"].includes(key)) : links;
     if (isShepherd) {
@@ -153,7 +170,7 @@
     const displayName = isShepherd ? (shepherdById(userSession.shepherdId) || {}).name || userSession.name : userSession ? userSession.name : "Koffi Dossou";
     const displayRole = userSession && userSession.role === "shepherd" ? "Berger" : userSession && userSession.role === "admin" ? "Admin" : "Propriétaire";
     const initials = displayName.split(/\s+/).map((part) => part[0]).slice(0, 2).join("").toUpperCase();
-    document.getElementById("app").innerHTML = `<div class="app-layout">
+    document.getElementById("app").innerHTML = `<div class="site-app-shell">${sharedHeader()}<div class="app-layout">
       <button class="sidebar-scrim" type="button" aria-label="Fermer le menu"></button>
       <aside class="sidebar"><a class="brand" href="index.html"><span class="brand-mark">R</span><span>RUMI<span class="brand-light">TRACK</span></span></a>
         <div class="nav-caption">MENU PRINCIPAL</div><nav class="side-nav" aria-label="Navigation de l'application">${nav}</nav>
@@ -163,7 +180,17 @@
         <div class="topbar-right"><button class="notification-button" id="notifications" aria-label="Afficher les alertes">♧<i></i></button>${isShepherd ? "" : `<div class="farm-select"><small>EXPLOITATION</small><strong>DAGBETO ▾</strong></div>`}<button class="profile-button" id="profile-menu" aria-label="Profil de ${escapeHtml(displayName)}"><span class="profile-avatar">${escapeHtml(initials)}</span><span class="profile-copy"><strong>${escapeHtml(displayName)}</strong><small>${displayRole}</small></span></button></div></header>
         <main class="page-content">${content}</main></div>
       <nav class="mobile-bottom-nav" aria-label="Navigation mobile">${bottom}</nav>
-    </div><div id="modal-root"></div><div id="toast-root" aria-live="polite"></div>`;
+    </div>${sharedFooter()}</div><div id="modal-root"></div><div id="toast-root" aria-live="polite"></div>`;
+    const appMenuToggle = document.querySelector(".app-menu-toggle");
+    const appNav = document.querySelector(".app-nav");
+    appMenuToggle.addEventListener("click", () => {
+      const isOpen = appNav.classList.toggle("open");
+      appMenuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+    appNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
+      appNav.classList.remove("open");
+      appMenuToggle.setAttribute("aria-expanded", "false");
+    }));
     const sidebar = document.querySelector(".sidebar");
     const toggle = document.querySelector(".sidebar-toggle");
     const scrim = document.querySelector(".sidebar-scrim");
@@ -175,15 +202,7 @@
     });
     scrim.addEventListener("click", closeSidebar);
     sidebar.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeSidebar));
-    document.querySelector("[data-action='logout']").addEventListener("click", () => {
-      try {
-        localStorage.removeItem(SESSION_KEY);
-        location.replace("login.html");
-      } catch (error) {
-        console.error("Impossible de fermer la session RUMITRACK :", error);
-        toast("La déconnexion n'a pas pu être effectuée.", true);
-      }
-    });
+    document.querySelectorAll("[data-action='logout']").forEach((logoutButton) => logoutButton.addEventListener("click", logout));
     const search = document.getElementById("global-search");
     if (search) search.addEventListener("keydown", (event) => {
       if (event.key === "Enter" && search.value.trim()) location.href = `animaux.html?q=${encodeURIComponent(search.value.trim())}`;
@@ -198,7 +217,13 @@
       location.replace("dashboard.html");
       return;
     }
-    root.innerHTML = `<main class="login-page"><section class="login-card" aria-labelledby="login-title"><a class="brand login-brand" href="index.html"><span class="brand-mark">R</span><span>RUMI<span class="brand-light">TRACK</span></span></a><span class="eyebrow">ESPACE ÉLEVAGE</span><h1 id="login-title">Connexion</h1><p class="login-intro">Connectez-vous à votre espace de suivi.</p><form id="login-form"><div class="form-field"><label for="login-role">Rôle</label><select id="login-role" name="role" required><option value="owner">Propriétaire</option><option value="shepherd">Berger</option><option value="admin">Admin</option></select></div><div class="form-field"><label for="login-email">Adresse e-mail</label><input id="login-email" name="email" type="email" autocomplete="username" required></div><div class="form-field"><label for="login-password">Mot de passe</label><input id="login-password" name="password" type="password" autocomplete="current-password" required></div><p class="login-error" id="login-error" role="alert"></p><button class="app-button login-submit" type="submit">Se connecter</button></form><aside class="demo-credentials"><strong>Comptes de démonstration</strong><span>Propriétaire : dagbeto@rumitrack.bj · 1234</span><span>Berger : berger@rumitrack.bj · 1234</span><span>Admin : admin@rumitrack.bj · 1234</span></aside></section></main>`;
+    root.innerHTML = `<div class="site-app-shell">${sharedHeader()}<main class="login-page"><section class="login-card" aria-labelledby="login-title"><a class="brand login-brand" href="index.html"><span class="brand-mark">R</span><span class="app-brand-copy"><strong>RUMITRACK</strong><small>Gestion d'élevage - Bénin</small></span></a><span class="eyebrow">ESPACE ÉLEVAGE</span><h1 id="login-title">Connectez-vous à votre compte</h1><p class="login-intro">Accédez à votre espace de suivi RUMITRACK.</p><form id="login-form"><div class="form-field"><label for="login-role">Rôle</label><select id="login-role" name="role" required><option value="owner">Propriétaire</option><option value="shepherd">Berger</option><option value="admin">Admin</option></select></div><div class="form-field"><label for="login-email">Adresse e-mail</label><input id="login-email" name="email" type="email" autocomplete="username" required></div><div class="form-field"><label for="login-password">Mot de passe</label><input id="login-password" name="password" type="password" autocomplete="current-password" required></div><p class="login-error" id="login-error" role="alert"></p><button class="app-button login-submit" type="submit">Se connecter</button></form><aside class="demo-credentials"><strong>Compte démo : dagbeto@rumitrack.bj</strong><span>Mot de passe : 1234</span><span>Berger : berger@rumitrack.bj · 1234</span><span>Admin : admin@rumitrack.bj · 1234</span></aside></section></main>${sharedFooter()}</div>`;
+    document.querySelector(".app-menu-toggle").addEventListener("click", (event) => {
+      const nav = document.querySelector(".app-nav");
+      const isOpen = nav.classList.toggle("open");
+      event.currentTarget.setAttribute("aria-expanded", String(isOpen));
+    });
+    document.querySelectorAll("[data-action='logout']").forEach((logoutButton) => logoutButton.addEventListener("click", logout));
     document.getElementById("login-form").addEventListener("submit", (event) => {
       event.preventDefault();
       const formData = new FormData(event.currentTarget);
@@ -227,6 +252,16 @@
       const nextPage = next ? next.split(/[?#]/)[0] : "";
       location.replace(allowedNextPages.includes(nextPage) ? next : "dashboard.html");
     });
+  }
+
+  function logout() {
+    try {
+      localStorage.removeItem(SESSION_KEY);
+      location.replace("login.html");
+    } catch (error) {
+      console.error("Impossible de fermer la session RUMITRACK :", error);
+      toast("La déconnexion n'a pas pu être effectuée.", true);
+    }
   }
 
   function toast(message, error) {
@@ -660,6 +695,7 @@
       const nav = document.querySelector(".landing-nav");
       if (nav.classList.contains("open")) { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
     }));
+    document.querySelectorAll("[data-action='logout']").forEach((logoutButton) => logoutButton.addEventListener("click", logout));
   }
 
   if (page === "landing") renderLanding();
